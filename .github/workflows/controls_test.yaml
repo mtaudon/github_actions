@@ -21,6 +21,8 @@ jobs:
 
       - name: Launch tests
         run: |
+          pwd
+          cd ../..
           pytest
       
       - name: Check Flake8 conventions
