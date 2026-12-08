@@ -1,5 +1,5 @@
 name: Pytest & Flake8 control Push
-on: push
+on: Push
 
 jobs:
   qa:
@@ -8,10 +8,10 @@ jobs:
 
     steps:
       - name: Checkout on main
-        uses: action/Checkout@v3
+        uses: actions/checkout@v4
 
       - name: Configure Python in VM
-        uses: action/setup-python@master
+        uses: action/setup-python@v5
         with:
           python-version: "3.14"
 
