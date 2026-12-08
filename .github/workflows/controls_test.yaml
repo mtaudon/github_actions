@@ -1,5 +1,5 @@
 name: Pytest & Flake8 control Push
-on: Push
+on: push
 
 jobs:
   qa:
